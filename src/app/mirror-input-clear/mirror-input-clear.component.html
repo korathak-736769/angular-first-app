@@ -1,0 +1,9 @@
+<input 
+type="text" 
+[formControl]="msgControl"
+placeholder="พิมพ์อะไรมาหน่อย..."
+>
+
+<h3>คุณกำลังพิมพ์ว่า: {{ msgControl.value }}</h3>
+
+<button (click)="onClearTextInput()">ล้างข้อมูล</button>

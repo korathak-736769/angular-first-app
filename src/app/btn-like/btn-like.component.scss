@@ -1,0 +1,36 @@
+$btn-primary: #007bff;
+$btn-hover: #0056b3;
+$btn-active: #004085;
+
+button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, $btn-primary, #0056b3);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+
+    &:hover {
+        background: linear-gradient(135deg, $btn-hover, #003d7a);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+    }
+
+    &:active {
+        background: $btn-active;
+        transform: translateY(0);
+        box-shadow: 0 2px 10px rgba(0, 123, 255, 0.3);
+    }
+
+    &::before {
+        content: '❤️';
+        font-size: 18px;
+    }
+}
